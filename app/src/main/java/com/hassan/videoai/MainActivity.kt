@@ -106,7 +106,7 @@ private fun AiVideoPage(isFr: Boolean, back: () -> Unit) {
     var prepared by remember { mutableStateOf(false) }
 
     Column(
-        modifier = Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
+        modifier = Modifier.fillMaxWidth().verticalScroll(rememberScrollState()),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
         Text(if (isFr) "Créer une vidéo avec l'IA" else "Ƙirƙiri bidiyo da AI",
