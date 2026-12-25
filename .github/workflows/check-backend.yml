@@ -5,6 +5,10 @@ on:
     branches: [ main, master ]
     paths:
       - "backend/**"
+      - "cloudflare-worker/**"
+      - "wrangler.toml"
+      - "cloudflare-worker/**"
+      - "wrangler.toml"
       - ".github/workflows/check-backend.yml"
   pull_request:
     paths:
@@ -27,3 +31,5 @@ jobs:
           node-version: "20"
       - name: Check backend JavaScript syntax
         run: node --check backend/src/server.js
+      - name: Check Cloudflare Worker JavaScript syntax
+        run: node --check cloudflare-worker/src/index.js
