@@ -1,0 +1,7 @@
+name = "hassan-video-ai-api"
+main = "cloudflare-worker/src/index.js"
+compatibility_date = "2026-12-25"
+
+[vars]
+AGNES_BASE_URL = "https://apihub.agnes-ai.com/v1"
+AGNES_TEXT_MODEL = "agnes-2.5-flash"
